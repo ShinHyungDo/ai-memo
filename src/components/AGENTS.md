@@ -11,10 +11,10 @@
 
 ## 컴포넌트 목록
 
-| 파일 | 역할 |
-|------|------|
-| `MemoForm.tsx` | 메모 생성/편집 모달 폼 |
-| `MemoItem.tsx` | 개별 메모 카드 렌더링 |
+| 파일           | 역할                      |
+| -------------- | ------------------------- |
+| `MemoForm.tsx` | 메모 생성/편집 모달 폼    |
+| `MemoItem.tsx` | 개별 메모 카드 렌더링     |
 | `MemoList.tsx` | 메모 목록 및 필터/검색 UI |
 
 ## Implementation Patterns
@@ -33,11 +33,7 @@ interface ComponentNameProps {
 export default function ComponentName({ ...props }: ComponentNameProps) {
   // 상태 및 로직
 
-  return (
-    <div className="...">
-      {/* JSX */}
-    </div>
-  )
+  return <div className="...">{/* JSX */}</div>
 }
 ```
 

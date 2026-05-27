@@ -9,7 +9,12 @@ interface MemoItemProps {
   onView: (memo: Memo) => void
 }
 
-export default function MemoItem({ memo, onEdit, onDelete, onView }: MemoItemProps) {
+export default function MemoItem({
+  memo,
+  onEdit,
+  onDelete,
+  onView,
+}: MemoItemProps) {
   const formatDate = (dateString: string) => {
     const date = new Date(dateString)
     return date.toLocaleDateString('ko-KR', {

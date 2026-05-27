@@ -41,11 +41,7 @@ export default function NewPage() {
 
   if (loading) return <div>Loading...</div>
 
-  return (
-    <div className="min-h-screen bg-gray-50">
-      {/* 콘텐츠 */}
-    </div>
-  )
+  return <div className="min-h-screen bg-gray-50">{/* 콘텐츠 */}</div>
 }
 ```
 

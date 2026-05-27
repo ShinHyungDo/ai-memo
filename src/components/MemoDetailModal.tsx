@@ -63,11 +63,7 @@ export default function MemoDetailModal({
     setSummaryError(null)
 
     try {
-      const data = await summarizeMemoAction(
-        memo.id,
-        memo.title,
-        memo.content
-      )
+      const data = await summarizeMemoAction(memo.id, memo.title, memo.content)
 
       if ('error' in data) {
         throw new Error(data.error)
@@ -140,8 +136,9 @@ export default function MemoDetailModal({
               <span
                 className={`px-3 py-1 rounded-full text-xs font-semibold border ${getCategoryColor(memo.category)}`}
               >
-                {MEMO_CATEGORIES[memo.category as keyof typeof MEMO_CATEGORIES] ??
-                  memo.category}
+                {MEMO_CATEGORIES[
+                  memo.category as keyof typeof MEMO_CATEGORIES
+                ] ?? memo.category}
               </span>
             </div>
           </div>

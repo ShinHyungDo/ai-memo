@@ -5,7 +5,11 @@ import { v4 as uuidv4 } from 'uuid'
 import { createServerSupabaseClient } from '@/lib/supabase/server'
 import { Memo, MemoFormData } from '@/types/memo'
 import { MemoRow } from '@/types/supabase'
-import { formDataToInsert, formDataToUpdate, rowToMemo } from '@/utils/memoMapper'
+import {
+  formDataToInsert,
+  formDataToUpdate,
+  rowToMemo,
+} from '@/utils/memoMapper'
 import { sampleMemosForSeed } from '@/utils/seedData'
 
 const HOME_PATH = '/'
@@ -136,9 +140,7 @@ export async function seedSampleDataAction(): Promise<boolean> {
   return true
 }
 
-export async function getMemoSummaryAction(
-  id: string
-): Promise<string | null> {
+export async function getMemoSummaryAction(id: string): Promise<string | null> {
   const supabase = createServerSupabaseClient()
 
   const { data, error } = await supabase
